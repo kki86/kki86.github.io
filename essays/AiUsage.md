@@ -10,19 +10,16 @@ labels:
   - Answers
 ---
 
-## Intro
-
 ### I. Introduction:
-
 
 Artificial Intelligence has become increasingly popular over the past few years. Many people use AI to find information, generate ideas, and help with everyday tasks. Tools such as ChatGPT allow users to ask questions and receive answers within seconds. Throughout ICS 314, I have mainly used ChatGPT as a resource when I needed help understanding assignments or needed help with solving coding problems (mainly with my bad code).
 
 ## II. Personal Experience with AI:
 
 1. Experience quizzes e.g. E18
--   I used Chat in some quizzes to help explain why some of my logic for the experience quiz does not work.
-1. Quizzes
--  
+-   I used Chat in some quizzes to help explain why some of my logic for the experience quiz does not work. An example prompt for one of the experiences was asking if my logic for adding numbers was adding up
+1. Pratice Quizzes/Quizzes
+-  For quizzes, ChatGPT was used in order fix syntax issues with the code written as often, they used functions that I was not familiar with as they were found in
 Essays
 Final project
 Learning a concept / tutorial
