@@ -35,7 +35,7 @@ Documenting code
 Quality assurance e.g. “What’s wrong with this code <code here>” or “Fix the ESLint errors in <code here>”
 Other uses in ICS 314 not listed
 
-## II. Impact on Learning and Understanding
+## III. Impact on Learning and Understanding
 
 AI has had a positive impact on my learning experience. It has made it easier to understand difficult concepts and find explanations when I get stuck. Instead of spending a long time searching for answers, I can ask ChatGPT specific questions and receive an explanation quickly. However, I have also learned that simply copying AI-generated answers does not help me understand the material. I still need to practice and work through problems on my own.
 
