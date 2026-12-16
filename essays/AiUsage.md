@@ -6,18 +6,34 @@ title: "The usage of AI in ICS 314 and my experience"
 date: 2026-12-15
 published: True
 labels:
-  - Questions
+  - AI
   - Answers
 ---
 
-# Design Patterns: Finding the Right Solution
+## Intro
 
-Finding a bathroom on campus is much easier when you have a map. Similarly, solving programming problems is easier when you have established solutions to follow. While developing our final project, Manoa Bathroom Finder, I learned how design patterns help simplify software development.
+### I. Introduction:
 
-## A Blueprint for Better Code
 
-Design patterns are reusable solutions to commonly occurring software design problems. Rather than providing exact code, they provide a blueprint for organizing software. They are generally divided into three categories: creational, structural, and behavioral patterns. Each helps developers solve different problems without starting from scratch.
+Artificial Intelligence has become increasingly popular over the past few years. Many people use AI to find information, generate ideas, and help with everyday tasks. Tools such as ChatGPT allow users to ask questions and receive answers within seconds. Throughout ICS 314, I have mainly used ChatGPT as a resource when I needed help understanding assignments or needed help with solving coding problems (mainly with my bad code).
 
+## II. Personal Experience with AI:
+
+1. Experience quizzes e.g. E18
+-   I used Chat in some quizzes to help explain why some of my logic for the experience quiz does not work.
+1. Quizzes
+-  
+Essays
+Final project
+Learning a concept / tutorial
+Answering a question in class or in Discord
+Asking or answering a smart-question
+Coding example e.g. “give an example of using Underscore .pluck”
+Explaining code
+Writing code
+Documenting code
+Quality assurance e.g. “What’s wrong with this code <code here>” or “Fix the ESLint errors in <code here>”
+Other uses in ICS 314 not listed
 ## Patterns in Action
 
 One pattern used in our project is the **Singleton pattern**. We use a variation of this pattern to reuse a `PrismaClient` instance during development, preventing unnecessary instances from being created.
