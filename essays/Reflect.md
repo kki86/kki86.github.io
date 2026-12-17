@@ -16,6 +16,8 @@ To me, software engineering is the process of designing and writing code that fu
 
 ## Agile Project Management
 
+![Agile Project Management](../img/sprint.png)
+
 Agile Project Management is an approach to managing projects that focuses on breaking down a larger project into smaller tasks, making incremental progress, and adapting to changes throughout development. In this class, we learned about a style of Agile Project Management called Issue Driven Project Management (IDPM). This approach involves creating issues that represent individual tasks, assigning them to team members, and tracking their progress throughout the project.
 
 I can see myself using this approach when working with larger groups because it provides a more organized and efficient way of distributing work. Without a proper management structure, team members might accidentally work on the same task or overlook important requirements.
