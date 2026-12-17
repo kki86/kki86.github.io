@@ -40,4 +40,4 @@ I use configuration management for both personal and collaborative projects, reg
 
 Overall, this class has helped me understand that software engineering is not limited to writing functional code. It also involves managing projects, utilizing existing resources, collaborating with others, and considering the long-term maintainability of software. Although the tools and programming
 
-<small><i>ChatGPT was used for spelling and polishing sentence str</i></small>
+<small><i>ChatGPT was used for spelling and polishing sentence structuring</i></small>
