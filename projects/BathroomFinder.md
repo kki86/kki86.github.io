@@ -30,7 +30,7 @@ The application also incorporates community-driven features, allowing registered
 My primary responsibility throughout the project was the development and integration of the interactive campus map. Utilizing Leaflet and React, I developed a map centered around the UH Mānoa campus that allows users to visualize restroom locations rather than relying solely on a traditional directory.
 
 <img class="img-fluid" src="https://manoa-bathroom-finder.github.io/images/current-app/map.png" alt="Interactive campus map">
-
+    
 As development progressed, I connected the interactive map to restroom data stored in our PostgreSQL database. I also implemented search and filtering capabilities, allowing users to narrow down restroom locations based on their individual preferences and accessibility requirements.
 
 In addition to developing the map, I contributed to the website's navigation system and administrative functionality. This included implementing an interactive location picker that allows administrators to assign geographical coordinates to restroom listings, as well as integrating opening and closing hours into restroom registration forms.
