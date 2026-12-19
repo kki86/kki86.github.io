@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: ../img/LineFollowingRobot/IMG_0192.jpg
+image: /img/LineFollowingRobot/IMG_0192.jpg
 title: "Autonomous Line-Following Robot"
 date: 2026
 published: true
