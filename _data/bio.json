@@ -2,16 +2,29 @@
   "basics": {
     "name": "Kainalu Ishikawa",
     "label": "Student",
-    "picture": "https://github.com/kki86.png",
+    "picture": "https://kki86.github.io/img/profile.jpeg",
     "email": "kki86@hawaii.edu",
     "phone": "808-333-4444",
     "website": "https://kki86.github.io",
     "summary": "I am a Computer Engineering student studying at the Univerity of Hawaii at Manoa.",
-    "location": { "address": "", "postalCode": "96822", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
+    "location": {
+      "address": "",
+      "postalCode": "96822",
+      "city": "Honolulu",
+      "countryCode": "USA",
+      "region": "Hawaii"
+    },
     "profiles": [
-      { "network": "github", "username": "kki86", "url": "http://github.com/kki86" },
-      { "network": "linkedin", "username": "Kainalu Ishikawa", "url": "https://www.linkedin.com/in/kainalu-ishikawa-8071b6432/" }
-
+      {
+        "network": "github",
+        "username": "kki86",
+        "url": "http://github.com/kki86"
+      },
+      {
+        "network": "linkedin",
+        "username": "Kainalu Ishikawa",
+        "url": "https://www.linkedin.com/in/kainalu-ishikawa-8071b6432/"
+      }
     ]
   },
   "interests": [
@@ -22,11 +35,11 @@
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "ROS2", "Javascript/Typescript" ]
+      "keywords": ["C", "C++", "ROS2", "Javascript/Typescript"]
     },
     {
       "name": "Toolsets/OS",
-      "keywords": [ "MacOS", "Ubuntu", "Git/GitHub", "Windows", "IOS", "ServiceNow" ]
+      "keywords": ["MacOS", "Ubuntu", "Git/GitHub", "Windows", "IOS", "ServiceNow"]
     }
   ],
   "education": [
@@ -36,7 +49,6 @@
       "studyType": "B.S.",
       "startDate": "2024",
       "endDate": "Present"
-    
     }
   ],
   "work": [
@@ -50,7 +62,6 @@
       "highlights": [
         "Developed and maintained CMDB management application",
         "Bug fixes/maintainence for existing application/features on the ServiceNow platform"
-
       ]
     },
     {
@@ -83,7 +94,7 @@
   "awards": [
     {
       "title": "B+ Scholarship",
-      "date": "2013-Present",
+      "date": "2024-Present",
       "awarder": "State of Hawaii",
       "summary": "Scholarships awarded to incoming freshmen and continuing students who complete a rigorous high school curriculum with a minimum overall GPA of 3.0 at a Hawai'i public school."
     }
